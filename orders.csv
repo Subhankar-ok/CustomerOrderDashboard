@@ -1,0 +1,6 @@
+Order ID,Customer Name,Product,Category,Quantity,Unit Price,Order Date,Country
+1001,John Doe,Laptop,Electronics,1,750,2025-01-15,India
+1002,Jane Smith,Headphones,Electronics,2,50,2025-01-18,India
+1003,John Doe,Mouse,Electronics,1,25,2025-02-10,India
+1004,Alice Brown,Chair,Furniture,1,100,2025-02-20,India
+1005,Bob Martin,Desk,Furniture,1,200,2025-03-05,India
